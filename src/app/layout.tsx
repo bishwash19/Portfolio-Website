@@ -33,7 +33,7 @@ const palanquin = Palanquin({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://bishwashkafle.com.np";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bishwashk.com.np";
 const title = `${profile.name} — ${profile.identity}`;
 const description = `${profile.name} is a Computer Science & Engineering undergraduate at Nepal Engineering College (2023 batch), a full-stack web developer, an AI/ML researcher working on wildlife classification for TinyML, and President of the IEEE nec Student Branch.`;
 
